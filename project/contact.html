@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Elevate Consulting</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a href="index.html" class="logo">ELEVATE <span>CONSULTING</span></a>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="case-studies.html">Case Studies</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <a href="contact.html" class="btn btn-dark nav-cta">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+
+        <details class="mobile-menu">
+            <summary>Menu <i class="fa-solid fa-bars"></i></summary>
+            <div class="mobile-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </details>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-label">Get in Touch</span>
+            <h1>Let's Talk About Your Business</h1>
+            <p>Have a challenge or a new opportunity in mind? Send a message and let's start a conversation.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-grid">
+
+            <div>
+                <span class="section-label">Contact Information</span>
+                <h2 class="section-title">Let's Start a Conversation</h2>
+
+                <p class="section-text">
+                    Share a little information about your business and what
+                    you would like to achieve. I'll be happy to discuss
+                    how we can work together.
+                </p>
+
+                <div class="contact-info">
+
+                    <div>
+                        <h3><i class="fa-regular fa-envelope service-icon"></i> Email</h3>
+                        <p>hello@elevateconsulting.com</p>
+                    </div>
+
+                    <div>
+                        <h3><i class="fa-solid fa-phone service-icon"></i> Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+
+                    <div>
+                        <h3><i class="fa-solid fa-location-dot service-icon"></i> Location</h3>
+                        <p>New York, NY</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <form class="contact-form" action="mailto:hello@elevateconsulting.com" method="post" enctype="text/plain">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="First Name" placeholder="Your first name" required minlength="2">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="Last Name" placeholder="Your last name" required minlength="2">
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="Email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" name="Company" placeholder="Your company name">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">What service are you interested in? *</label>
+
+                    <select id="service" name="Service" required>
+                        <option value="">Select a service</option>
+                        <option value="Growth Strategy">Growth Strategy</option>
+                        <option value="Operational Excellence">Operational Excellence</option>
+                        <option value="Leadership Development">Leadership Development</option>
+                        <option value="Market Entry and Expansion">Market Entry & Expansion</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="Message" placeholder="Tell me about your business and goals..." required minlength="10"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-dark">
+                    Send Message <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <section class="section" style="background: #e7ede8;">
+        <div class="container">
+
+            <span class="section-label">Frequently Asked Questions</span>
+            <h2 class="section-title">Before We Get Started</h2>
+
+            <div class="feature-grid">
+
+                <div class="feature-box">
+                    <h3>Who do you work with?</h3>
+                    <p>I work with business owners, CEOs, management teams, and growing organizations.</p>
+                </div>
+
+                <div class="feature-box">
+                    <h3>How does the process start?</h3>
+                    <p>We begin with a conversation to understand your business, challenges, and goals.</p>
+                </div>
+
+                <div class="feature-box">
+                    <h3>Are services customized?</h3>
+                    <p>Yes. Every project is adapted to the needs and objectives of the business.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ELEVATE <span>CONSULTING</span></a>
+                <p>Strategic consulting that drives measurable results. Partnering with leaders to unlock growth.</p>
+            </div>
+            <div>
+                <h4>QUICK LINKS</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="case-studies.html">Case Studies</a>
+                </div>
+            </div>
+            <div>
+                <h4>CONTACT</h4>
+                <div class="footer-links">
+                    <p>hello@elevateconsulting.com</p>
+                    <p>+1 (555) 123-4567</p>
+                    <p>New York, NY</p>
+                </div>
+            </div>
+            <div>
+                <h4>FOLLOW</h4>
+                <div class="footer-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Elevate Consulting. All rights reserved.</p>
+            <p>Privacy Policy &nbsp; | &nbsp; Terms of Service</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
